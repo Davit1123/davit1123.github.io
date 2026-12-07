@@ -7,7 +7,7 @@
 organization:
   organizer: "Davit Gogolashvili"
   group: "WIAS Research Group 6"
-  when: "Monday, November 23, 14:00"
+  when: "Monday, December 7, 14:00"
   where: "Room 406 (in person)"
   format: "Each session is led by a moderator and lasts one hour."
   # The three texts below allow Markdown: **bold**, and a pasted web address
@@ -46,6 +46,13 @@ program:
           url: https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf
           date: "Monday, November 23"
           moderator: Oleg
+
+        - title: Generalization Bounds for Transformer-Based Next-Token Prediction in a Language Model
+          authors: Kong, Dexheimer & Schmidt-Hieber
+          venue: arXiv, 2026
+          url: https://arxiv.org/abs/2606.13280
+          date: "Monday, December 7"
+          moderator: Johannes
 
 suggestions:
   invitation: >-
